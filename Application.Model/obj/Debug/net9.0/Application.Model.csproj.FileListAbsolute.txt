@@ -1,0 +1,12 @@
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.csproj.AssemblyReference.cache
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.AssemblyInfoInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.AssemblyInfo.cs
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.csproj.CoreCompileInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Model\bin\Debug\net9.0\Application.Model.deps.json
+D:\GSSAmedig\AmedigWeb\Application.Model\bin\Debug\net9.0\Application.Model.dll
+D:\GSSAmedig\AmedigWeb\Application.Model\bin\Debug\net9.0\Application.Model.pdb
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.dll
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\refint\Application.Model.dll
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\Application.Model.pdb
+D:\GSSAmedig\AmedigWeb\Application.Model\obj\Debug\net9.0\ref\Application.Model.dll

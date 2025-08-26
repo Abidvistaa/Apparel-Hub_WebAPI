@@ -1,0 +1,17 @@
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.csproj.AssemblyReference.cache
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.AssemblyInfoInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.AssemblyInfo.cs
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.csproj.CoreCompileInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Service.deps.json
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Service.dll
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Service.pdb
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Model.dll
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Repository.dll
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Repository.pdb
+D:\GSSAmedig\AmedigWeb\Application.Service\bin\Debug\net9.0\Application.Model.pdb
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Applicat.4A2B0D53.Up2Date
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.dll
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\refint\Application.Service.dll
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\Application.Service.pdb
+D:\GSSAmedig\AmedigWeb\Application.Service\obj\Debug\net9.0\ref\Application.Service.dll

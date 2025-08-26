@@ -1,0 +1,15 @@
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.csproj.AssemblyReference.cache
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.AssemblyInfoInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.AssemblyInfo.cs
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.csproj.CoreCompileInputs.cache
+D:\GSSAmedig\AmedigWeb\Application.Repository\bin\Debug\net9.0\Application.Repository.deps.json
+D:\GSSAmedig\AmedigWeb\Application.Repository\bin\Debug\net9.0\Application.Repository.dll
+D:\GSSAmedig\AmedigWeb\Application.Repository\bin\Debug\net9.0\Application.Repository.pdb
+D:\GSSAmedig\AmedigWeb\Application.Repository\bin\Debug\net9.0\Application.Model.dll
+D:\GSSAmedig\AmedigWeb\Application.Repository\bin\Debug\net9.0\Application.Model.pdb
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Applicat.32FAB035.Up2Date
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.dll
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\refint\Application.Repository.dll
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\Application.Repository.pdb
+D:\GSSAmedig\AmedigWeb\Application.Repository\obj\Debug\net9.0\ref\Application.Repository.dll
